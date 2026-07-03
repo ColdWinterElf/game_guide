@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:sonsoftheforest.fandom.com)",
+      "WebFetch(domain:www.gamesradar.com)",
+      "WebFetch(domain:sonsoftheforest.wiki.gg)"
+    ]
+  }
+}
